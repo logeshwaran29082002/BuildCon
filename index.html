@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--Icon-->
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <title>BuildCon</title>
+  </head>
+  <body>
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <span class="text-warning">Build</span>Con
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== Carousel ===== -->
+    <div
+      id="carouselExampleCaptions"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="assets/home-1.jpg"
+            class="d-block w-100"
+            alt="Modern building exterior"
+          />
+          <div class="carousel-caption">
+            <h5>Your Dream House</h5>
+            <p>
+              A place where comfort meets elegance. Discover modern living
+              designed just for you.
+            </p>
+            <p><a href="#about" class="btn btn-warning mt-3">Learn More</a></p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="assets/home-2.jpg"
+            class="d-block w-100"
+            alt="Construction site"
+          />
+          <div class="carousel-caption">
+            <h5>Always Dedicated</h5>
+            <p>
+              Driven by passion, powered by purpose — we never stop until your
+              vision becomes reality.
+            </p>
+            <p>
+              <a href="#services" class="btn btn-warning mt-3">Learn More</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="assets/home-3.jpg"
+            class="d-block w-100"
+            alt="Architectural design"
+          />
+          <div class="carousel-caption">
+            <h5>True Construction</h5>
+            <p>
+              Building trust, quality, and innovation — one project at a time.
+            </p>
+            <p>
+              <a href="#portfolio" class="btn btn-warning mt-3">Learn More</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-4 col-md-12 col-12">
+            <div class="about-img">
+              <img
+                src="assets/about.jpg"
+                class="img-fluid"
+                alt="About BuildCon"
+              />
+            </div>
+          </div>
+          <div class="col-lg-8 col-md-12 col-12 ps-lg-5 mt-md-5">
+            <div class="about-text">
+              <h2>
+                We Provide Best Quality <br />
+                Services Ever
+              </h2>
+              <p>
+                Our team is dedicated to delivering top-quality results with
+                precision and care. From planning to execution, we ensure every
+                detail meets the highest standards of excellence. Your
+                satisfaction is our priority.
+              </p>
+              <a href="#services" class="btn btn-warning">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services Section ===== -->
+    <section id="services" class="services section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-header text-center pb-5">
+              <h2>Our Services</h2>
+              <p>
+                We offer a wide range of professional solutions designed to meet
+                your needs with quality and reliability.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-white text-center bg-dark pb-2 h-100">
+              <div class="card-body">
+                <i class="bi bi-award"></i>
+                <h3 class="card-title">Best Quality</h3>
+                <p class="card-text">
+                  We ensure the highest standards in every project, using
+                  premium materials and expert craftsmanship to deliver lasting
+                  results you can trust. Excellence built into every detail.
+                </p>
+                <button class="btn btn-warning text-dark">Read More</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-white text-center bg-dark pb-2 h-100">
+              <div class="card-body">
+                <i class="bi bi-tree"></i>
+                <h3 class="card-title">Sustainability</h3>
+                <p class="card-text">
+                  We are committed to building a greener future through
+                  eco-friendly materials, energy-efficient methods, and
+                  sustainable design practices that reduce environmental impact.
+                </p>
+                <button class="btn btn-warning text-dark">Read More</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-white text-center bg-dark pb-2 h-100">
+              <div class="card-body">
+                <i class="bi bi-shield-check"></i>
+                <h3 class="card-title">Integrity</h3>
+                <p class="card-text">
+                  We believe in honesty, transparency, and accountability in
+                  every project we take on. Our reputation is built on trust,
+                  doing what's right, even when no one is watching.
+                </p>
+                <button class="btn btn-warning text-dark">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Portfolio Section ===== -->
+    <section id="portfolio" class="portfolio section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-header text-center pb-5">
+              <h2>Our Projects</h2>
+              <p>
+                From residential spaces to commercial landmarks, our projects
+                reflect precision, quality, and innovation in every detail.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-center bg-white pb-2 h-100">
+              <div class="card-body text-dark">
+                <div class="img-area mb-4">
+                  <img
+                    src="assets/project-1.jpg"
+                    alt="Modern residential building"
+                    class="img-fluid"
+                  />
+                </div>
+                <h3 class="card-title">Residential Complex</h3>
+                <p class="card-text">
+                  Building is more than just construction — it's about creating
+                  strong foundations, lasting relationships, and spaces that
+                  inspire future generations.
+                </p>
+                <button class="btn btn-warning text-dark">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-center bg-white pb-2 h-100">
+              <div class="card-body text-dark">
+                <div class="img-area mb-4">
+                  <img
+                    src="assets/project-2.jpg"
+                    alt="Commercial building"
+                    class="img-fluid"
+                  />
+                </div>
+                <h3 class="card-title">Commercial Center</h3>
+                <p class="card-text">
+                  Every building we create tells a story of dedication,
+                  innovation, and craftsmanship that inspires progress and
+                  strengthens communities.
+                </p>
+                <button class="btn btn-warning text-dark">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card text-center bg-white pb-2 h-100">
+              <div class="card-body text-dark">
+                <div class="img-area mb-4">
+                  <img
+                    src="assets/project-3.jpg"
+                    alt="Architectural design"
+                    class="img-fluid"
+                  />
+                </div>
+                <h3 class="card-title">Innovation Hub</h3>
+                <p class="card-text">
+                  Construction is not just work — it's our passion to build
+                  trust, quality, and spaces that enrich lives for generations,
+                  crafting spaces that stand the test of time.
+                </p>
+                <button class="btn btn-warning text-dark">Learn More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Team Section ===== -->
+    <section id="team" class="team section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-header text-center pb-5">
+              <h2>Our Team</h2>
+              <p>
+                Our team is made up of skilled professionals dedicated to
+                excellence, collaboration, and delivering the best results for
+                every project.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card text-center h-100">
+              <div class="card-body">
+                <img
+                  src="assets/team-1.jpg"
+                  alt="Jack Wilson"
+                  class="img-fluid rounded-circle"
+                />
+                <h3 class="card-title py-2">Jack Wilson</h3>
+                <p class="card-text">
+                  A dedicated project manager with a passion for precision,
+                  quality, and teamwork — ensuring every project is completed to
+                  perfection!
+                </p>
+                <p class="socials">
+                  <i class="bi bi-twitter text-dark mx-1"></i>
+                  <i class="bi bi-facebook text-dark mx-1"></i>
+                  <i class="bi bi-linkedin text-dark mx-1"></i>
+                  <i class="bi bi-instagram text-dark mx-1"></i>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card text-center h-100">
+              <div class="card-body">
+                <img
+                  src="assets/team-2.jpg"
+                  alt="Oliver"
+                  class="img-fluid rounded-circle"
+                />
+                <h3 class="card-title py-2">Oliver</h3>
+                <p class="card-text">
+                  A skilled engineer focused on precision and performance,
+                  delivering high-quality solutions that exceed client
+                  expectations every time!
+                </p>
+                <p class="socials">
+                  <i class="bi bi-twitter text-dark mx-1"></i>
+                  <i class="bi bi-facebook text-dark mx-1"></i>
+                  <i class="bi bi-linkedin text-dark mx-1"></i>
+                  <i class="bi bi-instagram text-dark mx-1"></i>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card text-center h-100">
+              <div class="card-body">
+                <img
+                  src="assets/team-3.jpg"
+                  alt="Madison"
+                  class="img-fluid rounded-circle"
+                />
+                <h3 class="card-title py-2">Madison</h3>
+                <p class="card-text">
+                  A talented designer with a keen sense of style and
+                  functionality, creating spaces that blend beauty, comfort, and
+                  purpose.
+                </p>
+                <p class="socials">
+                  <i class="bi bi-twitter text-dark mx-1"></i>
+                  <i class="bi bi-facebook text-dark mx-1"></i>
+                  <i class="bi bi-linkedin text-dark mx-1"></i>
+                  <i class="bi bi-instagram text-dark mx-1"></i>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card text-center h-100">
+              <div class="card-body">
+                <img
+                  src="assets/team-4.jpg"
+                  alt="Charlotte"
+                  class="img-fluid rounded-circle"
+                />
+                <h3 class="card-title py-2">Charlotte</h3>
+                <p class="card-text">
+                  A dedicated architect who combines innovation and technical
+                  expertise to design structures that are functional,
+                  sustainable, and visually inspiring.
+                </p>
+                <p class="socials">
+                  <i class="bi bi-twitter text-dark mx-1"></i>
+                  <i class="bi bi-facebook text-dark mx-1"></i>
+                  <i class="bi bi-linkedin text-dark mx-1"></i>
+                  <i class="bi bi-instagram text-dark mx-1"></i>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="contact section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-header text-center pb-5">
+              <h2>Contact Us</h2>
+              <p>
+                We're here to help you bring your vision to life. Get in touch
+                with our team for inquiries, quotes, or collaborations.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row m-0 justify-content-center">
+          <div class="col-md-12 p-0 pt-4 pb-4">
+            <form action="#" class="bg-light p-4 m-auto contact-form">
+              <div class="row">
+                <div class="col-md-12">
+                  <div class="mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      required
+                      placeholder="Your Full Name"
+                    />
+                  </div>
+                </div>
+                <div class="col-md-12">
+                  <div class="mb-3">
+                    <input
+                      type="email"
+                      class="form-control"
+                      required
+                      placeholder="Your Email Here"
+                    />
+                  </div>
+                </div>
+                <div class="col-md-12">
+                  <div class="mb-3">
+                    <textarea
+                      rows="5"
+                      required
+                      class="form-control"
+                      placeholder="Your Query Here"
+                    ></textarea>
+                  </div>
+                </div>
+                <div class="col-md-12 text-center">
+                  <button class="btn btn-warning btn-lg mt-3">Send Now</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer Section ===== -->
+    <footer class="bg-dark p-3 text-center">
+      <div class="container">
+        <p class="text-white mb-0">
+          All Rights Reserved <br />© 2025 BuildCon. Built with passion and
+          precision.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
